@@ -1,7 +1,8 @@
 # rexplained-media
 
 Public, temporary hosting for Rex-plained (and other channel) videos, only so Metricool can fetch them.
-The project itself lives in dcknowles04/Agent-Testing (`rexplained/`, see its CLAUDE.md "Publishing an episode").
+The project itself lives in dcknowles04/youtube-automation (`channels/rexplained/`; see its root CLAUDE.md
+"Publishing an episode"). That repo moved to a new Claude account on Dec 5, 2026: see its `docs/handoff/START-HERE.md`.
 
 Rules:
 - Files here are public. Only put finished, ready-to-post videos and thumbnails here, under `epNN/`.
